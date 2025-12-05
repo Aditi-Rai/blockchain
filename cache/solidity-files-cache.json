@@ -1,0 +1,113 @@
+{
+  "_format": "hh-sol-cache-2",
+  "files": {
+    "/Users/I528988/Library/Containers/com.microsoft.teams2/Data/Downloads/blockchain/contracts/VulnerableLottery.sol": {
+      "lastModificationDate": 1764961482570,
+      "contentHash": "d93532108446cb29fe6830dcb0bfb348",
+      "sourceName": "contracts/VulnerableLottery.sol",
+      "solcConfig": {
+        "version": "0.8.20",
+        "settings": {
+          "evmVersion": "paris",
+          "optimizer": {
+            "enabled": false,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.20"
+      ],
+      "artifacts": [
+        "VulnerableLottery"
+      ]
+    },
+    "/Users/I528988/Library/Containers/com.microsoft.teams2/Data/Downloads/blockchain/contracts/fix_1.sol": {
+      "lastModificationDate": 1764961482570,
+      "contentHash": "bc4425e35f486bf2c3efd47d31b81dbd",
+      "sourceName": "contracts/fix_1.sol",
+      "solcConfig": {
+        "version": "0.8.20",
+        "settings": {
+          "evmVersion": "paris",
+          "optimizer": {
+            "enabled": false,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.20"
+      ],
+      "artifacts": [
+        "FixedLotteryPrevRandao"
+      ]
+    },
+    "/Users/I528988/Library/Containers/com.microsoft.teams2/Data/Downloads/blockchain/contracts/fix_2.sol": {
+      "lastModificationDate": 1764961482570,
+      "contentHash": "41456dd1f5d41adb59b70a5c084d78fe",
+      "sourceName": "contracts/fix_2.sol",
+      "solcConfig": {
+        "version": "0.8.20",
+        "settings": {
+          "evmVersion": "paris",
+          "optimizer": {
+            "enabled": false,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.20"
+      ],
+      "artifacts": [
+        "FixedLotteryCommitReveal"
+      ]
+    }
+  }
+}
